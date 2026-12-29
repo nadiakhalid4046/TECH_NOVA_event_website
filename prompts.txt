@@ -1,0 +1,28 @@
+
+PROJECT: TechNova - Student Innovation Fest
+
+AI TOOL USED: ChatGPT
+
+PROMPT 1: Event Brand Identity
+Create a professional brand identity for a student
+technology event named TechNova 2027.
+
+PROMPT 2: Homepage Content
+Generate an attractive homepage heading and
+introduction for a university technology festival.
+
+PROMPT 3: About Section
+Write a short and professional About Us section
+for a student innovation and technology event.
+
+PROMPT 4: Event Schedule
+Create a simple event schedule with four activities
+and their timings.
+
+PROMPT 5: Registration Section
+Generate suitable text for an event registration
+section.
+
+PROMPT 6: Website Design
+Suggest a modern dark navy and purple color theme
+for a technology event promotion website.
